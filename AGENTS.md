@@ -13,6 +13,7 @@
 - `screenshots/`: PNGs used by the README
 
 ## Conventions
+- Default branch is `dev`: branch from `dev`, open PRs into `dev` (there is no `main`).
 - Conventional Commits, one topic per PR.
 - No new dependency without a reason in the PR. Keep it a single file with no build step.
 - If you rename a matchup `id`, update both `advanceTeam()` and `resetBracket()`.

@@ -52,10 +52,10 @@ screenshots/   README screenshots
 
 ## Contributing
 
-1. Create a branch: `feat/<topic>` or `fix/<topic>`.
+1. Branch from `dev` (the default branch): `feat/<topic>` or `fix/<topic>`.
 2. Serve the page with `npx serve .` and check the bracket by hand: fill in a series, see the winner move on, then reset.
 3. Commits follow Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`).
-4. Open a PR with a short description, and a screenshot for UI changes.
+4. Open a PR against `dev` with a short description, and a screenshot for UI changes.
 
 Details in [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents: see [AGENTS.md](AGENTS.md).
 
